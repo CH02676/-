@@ -1,0 +1,14 @@
+node_modules/
+dist/
+dev-dist/
+coverage/
+android/app/build/
+android/.gradle/
+android/local.properties
+android/capacitor-cordova-android-plugins/
+*.apk
+*.log
+bash.exe.stackdump
+
+.env.local
+.env*.local
